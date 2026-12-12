@@ -1,64 +1,46 @@
-# JEFF OLIVEIRA
-### `AI ENGINEER / COMPUTATIONAL THINKER`
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1b2838&height=170&section=header&text=Jeff%20Oliveira&fontSize=44&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer&descAlignY=60&descSize=20&descColor=58a6ff" alt="header"/>
 
-<p align="center">
-  <samp>ENGINEERING BEYOND THE VISIBLE LAYER.</samp>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Multi-Agent+Systems+%7C+RAG+%7C+MCP;LLM+Security;Attention%28Q%2CK%2CV%29+%3D+softmax%28QK%5ET+%2F+sqrt%28d_k%29%29V" alt="typing" />
+</div>
+
+<br>
+
+Engenheiro de IA com foco em sistemas multiagente, RAG e integração de LLMs com ferramentas e APIs. Base em infraestrutura e segurança da informação (cerca de 16 anos), IA aplicada desde 2022. Cursando Inteligência Artificial e Machine Learning.
+
+<p>
+  <img src="https://img.shields.io/badge/CLLMSP-LLM%20Security%20(2026)-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Pentest-Solyd%20(2018)-444?style=flat-square" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems;Exploring+Mathematical+Structures;Decoding+Signals+%26+Neural+Networks;Breaking+Limits+Through+Engineering" />
+### Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-FF6F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Vector%20DB-009688?style=flat-square" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 </p>
 
----
+### Fundamentos
 
-### `01 / THINK`
+$$\cos(\mathbf{q},\mathbf{d})=\frac{\mathbf{q}^\top\mathbf{d}}{\lVert\mathbf{q}\rVert\lVert\mathbf{d}\rVert} \qquad X[k]=\sum_{n=0}^{N-1}x[n]\,e^{-j2\pi kn/N}$$
 
-I build intelligent systems and explore the intersection of Artificial Intelligence, Applied Mathematics, Physics and Cybersecurity.
+Álgebra linear · Fourier e DSP · Embeddings · Segurança de LLMs
 
-From multi-agent architectures to Fourier transforms, from neural networks to low-level system investigation.
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+</div>
 
-**Code is the interface. Mathematics is the language. Intelligence is the experiment.**
-
-### `02 / EXPLORE`
-
-| FIELD | RESEARCH & ENGINEERING |
-|:---|:---|
-| ◈ AI ENGINEERING | LLMs · Multi-Agents · RAG · MCP |
-| ∑ MATHEMATICS | Linear Algebra · Calculus · Probability |
-| ∿ PHYSICS / DSP | Fourier · Signal Processing · Spectral Analysis |
-| ⌘ CYBERSECURITY | Linux · Offensive Security · LLM Security |
-| ⬡ COMPUTING | Python · Automation · APIs · Vector Databases |
-
-### `03 / EQUATIONS`
-
-$$
-\mathcal{F}\{x(t)\} = X(f)
-$$
-
-$$
-y = \sigma(Wx+b)
-$$
-
-$$
-\text{Intelligence} = \text{Data} + \text{Mathematics} + \text{Computation}
-$$
-
-### `04 / EXPERIMENTS`
-
-- **AI Systems** — Multi-agent ecosystems, RAG and intelligent automation.
-- **Audio Intelligence** — DSP, Fourier analysis and spectral visualization.
-- **Cyber Research** — Vulnerability analysis, Linux and AI security.
-- **Computational Projects** — Python, APIs and experimental engineering.
-
-### `05 / TRANSMISSION`
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/euojeffoliver/">
-    <img src="https://img.shields.io/badge/LINKEDIN-00F7FF?style=flat-square&logo=linkedin&logoColor=black"/>
-  </a>
-  <img src="https://img.shields.io/badge/STATUS-ALWAYS_EXPLORING-111111?style=flat-square&color=00F7FF"/>
+<p>
+  <a href="https://www.linkedin.com/in/euojeffoliver"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:ojeffluiz@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
-<p align="center">
-  <samp>01001001 01001110 01010100 01000101 01001100 01001100 01001001 01000111 01000101 01001110 01000011 01000101</samp>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2838,100:0d1117&height=90&section=footer" alt="footer"/>
