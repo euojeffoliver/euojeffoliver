@@ -34,8 +34,8 @@ $$\cos(\mathbf{q},\mathbf{d})=\frac{\mathbf{q}^\top\mathbf{d}}{\lVert\mathbf{q}\
 Álgebra linear · Fourier e DSP · Embeddings · Segurança de LLMs
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=euojeffoliver&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euojeffoliverO&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
 </div>
 
 <p>
